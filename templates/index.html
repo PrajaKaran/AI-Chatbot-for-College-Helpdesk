@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Helpdesk Chatbot</title>
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <!-- Using jQuery for easy AJAX calls (typical for such projects) -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h2>🎓 College AI Helpdesk</h2>
+            <p>Ask me about admissions, exams, or facilities!</p>
+        </div>
+        
+        <div class="chat-box" id="chat-box">
+            <!-- Initial greeting message -->
+            <div class="bot-message message">
+                <p>Hello! I am the College AI Assistant. How can I help you today?</p>
+            </div>
+        </div>
+        
+        <div class="chat-input-area">
+            <form id="chat-form">
+                <input type="text" id="user-input" name="msg" placeholder="Type your message here..." required autocomplete="off">
+                <button type="submit" id="send-btn">Send</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Link to external JS -->
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

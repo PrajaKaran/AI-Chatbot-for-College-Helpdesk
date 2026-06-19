@@ -1,0 +1,159 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "How are you",
+        "Is anyone there?",
+        "Hello",
+        "Good day",
+        "Whats up",
+        "Hey",
+        "Hi there"
+      ],
+      "responses": [
+        "Hello! Welcome to the College Helpdesk. How can I assist you today?",
+        "Hi there! How can I help you with your college queries?",
+        "Greetings! I am the College AI Assistant. What do you need help with?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "See you later",
+        "Goodbye",
+        "Catch you later",
+        "Ok bye"
+      ],
+      "responses": [
+        "Goodbye! Have a great day ahead.",
+        "See you later! Feel free to ask if you have more questions.",
+        "Bye! Best of luck with your studies."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "That's helpful",
+        "Awesome, thanks",
+        "Thanks for helping me"
+      ],
+      "responses": [
+        "You're welcome! Happy to help.",
+        "Any time! Let me know if you need anything else.",
+        "My pleasure!"
+      ]
+    },
+    {
+      "tag": "name",
+      "patterns": [
+        "What is your name",
+        "Who are you",
+        "What should I call you",
+        "Your name please",
+        "Identify yourself"
+      ],
+      "responses": [
+        "I am the College AI Helpdesk Bot, designed to assist you with your college-related questions!",
+        "You can call me your friendly College AI Assistant.",
+        "I'm an AI chatbot built to help you out with admissions, exams, and more."
+      ]
+    },
+    {
+      "tag": "creator",
+      "patterns": [
+        "Who made you",
+        "Who created you",
+        "Who built you",
+        "Are you human"
+      ],
+      "responses": [
+        "I am an AI chatbot created as a final-year internship project!",
+        "I was developed by a very talented engineering student to help answer college queries.",
+        "I'm a machine learning model built to make college life easier."
+      ]
+    },
+    {
+      "tag": "admissions",
+      "patterns": [
+        "How can I apply for admission?",
+        "What is the admission procedure?",
+        "Tell me about admissions",
+        "I want to take admission",
+        "Admission process",
+        "When do admissions start?",
+        "What are the criteria for admission?"
+      ],
+      "responses": [
+        "Admissions for the upcoming academic year start in June. You can apply online through the college portal.",
+        "The admission process is fully online. Please visit our website's admission section to fill out the form.",
+        "To apply, you need to submit the online form along with your previous academic transcripts. Cut-off marks are usually announced in July."
+      ]
+    },
+    {
+      "tag": "exams",
+      "patterns": [
+        "When are the exams?",
+        "Exam schedule",
+        "Tell me about mid terms",
+        "When do final exams start?",
+        "Exam timetable",
+        "Is the exam date announced?"
+      ],
+      "responses": [
+        "Mid-term exams are typically held in October, and final semester exams in December.",
+        "The exact exam timetable will be published on the notice board and the student portal two weeks before the exams begin.",
+        "Please check the student dashboard for the latest updates on exam schedules."
+      ]
+    },
+    {
+      "tag": "facilities",
+      "patterns": [
+        "What facilities does the college have?",
+        "Tell me about the library",
+        "Is there a hostel?",
+        "Hostel facility",
+        "Does the college have a canteen?",
+        "Sports facilities",
+        "Campus facilities"
+      ],
+      "responses": [
+        "Our campus includes a well-equipped central library, separate hostels for boys and girls, a hygienic canteen, and a large sports ground.",
+        "We have a state-of-the-art computer lab, library open till 8 PM, and comfortable hostel accommodations.",
+        "The college offers excellent facilities including Wi-Fi across the campus, a spacious cafeteria, and various sports clubs."
+      ]
+    },
+    {
+      "tag": "fees",
+      "patterns": [
+        "What is the fee structure?",
+        "How much are the fees?",
+        "Fee details",
+        "Semester fee",
+        "Hostel fee"
+      ],
+      "responses": [
+        "The fee structure depends on the course you choose. Please refer to the 'Fees' section on our official college website for detailed information.",
+        "Semester fees can be paid online via the student portal. Hostel fees are separate and paid annually."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "How can I contact the college?",
+        "College phone number",
+        "Contact details",
+        "Admin office number",
+        "Email address of college"
+      ],
+      "responses": [
+        "You can reach the administration office at +91-1234567890 or email us at info@college.edu.",
+        "For specific queries, please visit the contact page on our website or call our toll-free helpdesk number."
+      ]
+    }
+  ]
+}

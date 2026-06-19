@@ -1,0 +1,6 @@
+Flask
+nltk
+scikit-learn
+scipy
+numpy
+duckduckgo-search
